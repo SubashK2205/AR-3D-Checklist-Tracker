@@ -1,0 +1,47 @@
+# Python & Virtual Environments
+.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+# Environment & Secrets
+.env
+*.local
+
+# Runtime Data & Storage (keep folder structure via .gitkeep)
+uploaded-cad/*
+!uploaded-cad/.gitkeep
+!uploaded-cad/samples/
+inspection-results/*
+!inspection-results/.gitkeep
+*.db
+*.sqlite
+*.sqlite3
+
+# AI Model Checkpoints (large weights)
+*.pt
+*.pth
+*.onnx
+*.safetensors
+*.ckpt
+!tests/fixtures/**
+
+# Unity Generated Folders
+mobile-app/UnityProject/[Ll]ibrary/
+mobile-app/UnityProject/[Tt]emp/
+mobile-app/UnityProject/[Oo]bj/
+mobile-app/UnityProject/[Bb]uild/
+mobile-app/UnityProject/[Bb]uilds/
+mobile-app/UnityProject/[Ll]ogs/
+mobile-app/UnityProject/[Uu]ser[Ss]ettings/
+mobile-app/UnityProject/*.csproj
+mobile-app/UnityProject/*.sln
+
+# OS & Editor
+.DS_Store
+Thumbs.db
+.vscode/settings.json
